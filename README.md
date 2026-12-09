@@ -6,7 +6,7 @@
 Estudante de Engenharia da Computação na UTFPR, com experiência em desenvolvimento de software, aplicações web, testes de sistemas e suporte técnico.
 
 - Atualmente cursando Engenharia da Computação na UTFPR.
-- Interesse em desenvolvimento Full Stack e sistemas embarcados.
+- Interesse em desenvolvimento e sistemas embarcados.
 - Desenvolvendo meu TCC sobre afinação automática de instrumentos musicais.
 - Aberto a oportunidades na área de tecnologia e desenvolvimento de software.
 - Cascavel, Paraná, Brasil.
